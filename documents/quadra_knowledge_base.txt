@@ -1,0 +1,271 @@
+=== CHUNK QDR-001 ===
+Title: What is Quadra? Company overview
+Category: Company
+Source: https://quadra.in/ , https://quadra.in/about-us/
+Quadra is an Indian provider of ERP and CRM software for construction, contracting and real estate organisations. The company behind Quadra is QIS Software Pvt Ltd.
+Quadra was founded in 2000 by a team of civil engineers, real estate specialists and technology innovators. It has over 25 years of experience in this industry.
+Figures published on the website: 500+ happy clients, 10,000+ projects, 25+ successful years and installations in 10+ countries.
+
+=== CHUNK QDR-002 ===
+Title: Quadra vision, mission and values
+Category: Company
+Source: https://quadra.in/about-us/
+Vision: To become the global benchmark for ERP and CRM solutions in the construction, contracting and real estate industries through innovation, technology and research.
+Mission: To provide robust and innovative business solutions that help clients deliver projects more efficiently, cost-effectively and on schedule, with higher customer satisfaction.
+Values: Quadra values people, honesty, ethics, respect for clients and continuous progress.
+
+=== CHUNK QDR-003 ===
+Title: Why choose Quadra
+Category: Company
+Source: https://quadra.in/about-us/ , https://quadra.in/faq/
+- Built only around construction, contracting and real estate workflows, with deep domain knowledge.
+- One platform for projects, sales, finance, HR, inventory and compliance.
+- Configurable modules, approval hierarchies and user roles.
+- Certified implementation process and post-implementation support, onboarding and periodic training.
+- Real-time dashboards and reports, and AI being added to reporting and decision-making.
+
+=== CHUNK QDR-004 ===
+Title: List of Quadra products and solutions
+Category: Products
+Source: https://quadra.in/
+Quadra offers these products and solutions:
+1. Quadra ERP: ERP software for construction, contracting and real estate companies.
+2. QCRM: CRM software for real estate developers, builders, brokers and agents.
+3. QMART (also written Q-Mart): shopping mall and commercial property management software.
+4. QDOC: document management software.
+5. Quadra RERA: tools for RERA compliance (RERA is India's real estate regulation law and authority).
+
+=== CHUNK QDR-005 ===
+Title: Quadra ERP for construction: overview
+Category: Product: ERP
+Source: https://quadra.in/construction-erp-software/
+Quadra ERP is construction ERP software that brings project management, estimating, procurement, finance, HR, inventory and client management into one system.
+It supports multiple companies, projects, currencies and languages. It is web-based, needs no installation on each workstation and supports mobile use by site teams.
+Highlights: budget versus actual tracking, BOQ-based estimation, multi-level mobile approvals, automatic alerts, MIS dashboards, AI tools, BI dashboard, and portals for clients, vendors and contractors.
+
+=== CHUNK QDR-006 ===
+Title: Quadra ERP modules: estimation, purchase and inventory
+Category: Product: ERP
+Source: https://quadra.in/construction-erp-software/
+Estimation: activity master, Work Breakdown Structure (WBS), project budgeting and estimation, versioning and revisions, stage closing.
+Purchase management: material forecasting, RFQs, supplier quote comparison, purchase orders and amendments, supplier advance control, multi-level approvals, invoices and payments.
+Inventory management: storage locations, goods receipt (GRN), material issue and return, site-to-site transfer, material testing, consumption entry, stock status.
+Fixed assets: purchase, coding, usage, transfer, depreciation, register, repair and maintenance, AMC tracking, hiring.
+
+=== CHUNK QDR-007 ===
+Title: Quadra ERP modules: finance, subcontracts, leasing, billing, HR
+Category: Product: ERP
+Source: https://quadra.in/construction-erp-software/
+Financial accounting: project-centric and multi-company accounting, receivables and payables, taxation, multi-currency, cost and profit centres, balance sheet, profit and loss, cash flow projections, consolidation, audit trail.
+Subcontracts: tender management, work orders, measurement book, running account (RA) bills, contractor advances, retention.
+Lease and rental: enquiries, agreements, brokers, payment schedules, receipts, security deposit refunds.
+Client sales billing: work completion, bill submission and certification, customer receipts.
+HRMS and payroll: recruitment, onboarding, employee self-service, training, loans, leave, reimbursements, biometric attendance.
+
+=== CHUNK QDR-008 ===
+Title: QCRM real estate CRM: overview
+Category: Product: QCRM
+Source: https://quadra.in/real-estate-crm-software/
+QCRM is Quadra's CRM software for real estate. It covers pre-sales and post-sales, from the first enquiry to booking, payment collection and handover.
+It collects leads from websites, chat, social media and property portals into one place so that leads are not lost.
+It is used by builders, developers, brokers and agents, works with multiple projects and can be used on smartphones.
+
+=== CHUNK QDR-009 ===
+Title: QCRM modules: Qleads (pre-sale) and QCRM (post-sale)
+Category: Product: QCRM
+Source: https://quadra.in/real-estate-crm-software/
+Qleads (pre-sale): lead capture and scoring, bulk lead registration, follow-ups, site visits, real-time unit availability, unit blocking, booking and token payments, offer letters, email marketing, call and WhatsApp support.
+QCRM (post-sale): customer and booking records with KYC documents, payment schedules and collections, demand letters based on project milestones, interest calculation and waivers, car park allocation, booking transfer and cancellation, broker management, NOC letters, and messages by email, WhatsApp and SMS.
+
+=== CHUNK QDR-010 ===
+Title: QCRM pricing controls and collection features
+Category: Product: QCRM
+Source: https://quadra.in/real-estate-crm-software/
+QCRM has multi-level controls for residential unit sales pricing: cost sheets, premium rates (floor, view, facing), discount rules, payment schedules and approval workflows.
+For collections it provides payment follow-up, timely alerts, automated reminders and tracking of committed versus actual payments.
+Note: these are software features. They are not a price list for Quadra software.
+
+=== CHUNK QDR-011 ===
+Title: QMART shopping mall management software: overview
+Category: Product: QMART
+Source: https://quadra.in/shopping-mall-management-software/
+QMART is Quadra's software for mall owners and commercial property managers. It manages tenants, leases, billing, maintenance, complaints, parking, finance and reports on one platform.
+It supports GST-compliant billing, e-invoicing and Tally integration. The website states adoption can take as little as a week.
+
+=== CHUNK QDR-012 ===
+Title: QMART modules
+Category: Product: QMART
+Source: https://quadra.in/shopping-mall-management-software/
+Tenant management: tenant creation, premises, lease details, tax and bill settings.
+Operations: rental, CAM (common area maintenance), marketing and utility billing (electricity, DG, HVAC, water, LPG), MIS reports.
+Finance: Tally or Quadra integration, GST reports, e-invoice, account reports.
+Parking: third-party software integration, parking count, graphical reports.
+Inventory: asset profile, location and register, planned preventive maintenance (PPM) allocation, disposal.
+Facility: complaint registration, assignment and tracking.
+
+=== CHUNK QDR-013 ===
+Title: QDOC document management software: overview
+Category: Product: QDOC
+Source: https://quadra.in/document-management-software/
+QDOC is Quadra's document management software for construction, contracting and real estate. It stores documents centrally and routes them through configurable workflows and approvals.
+It handles documents for sales and CRM, procurement, contracts, payroll, estimating, project planning, vendors, compliance, audit and engineering drawings.
+The website states adoption can take as little as a week.
+
+=== CHUNK QDR-014 ===
+Title: QDOC components and security
+Category: Product: QDOC
+Source: https://quadra.in/document-management-software/
+Components: Workflow Platform (roles and authorisation), Rules Engine (document flow rules), Content Management (templates and reports), Rules Management (creating and enforcing business rules).
+Security: document encryption, user authentication, role-based access, audit trails, secure file transfer, backup management.
+Other features: digital archiving, version control and access from any location.
+
+=== CHUNK QDR-015 ===
+Title: Quadra RERA compliance features
+Category: Product: RERA
+Source: https://quadra.in/rera/
+Quadra RERA helps real estate developers with RERA compliance:
+- Estimation of values in RERA format, with time limits for data entry.
+- Periodic work progress entries with reminders.
+- Approval or rejection of progress updates, with remarks.
+- Upload of building activity and development progress and other documents to the RERA portal.
+- Workflow and escalation alerts, dashboards and reports.
+
+=== CHUNK QDR-016 ===
+Title: Industries served and integrations
+Category: General
+Source: https://quadra.in/ , https://quadra.in/faq/
+Industries: real estate, construction, contracting and shopping malls. The FAQ also mentions project-based industries, mechanical engineering, interior design, facility management and other service sectors.
+Integrations: Tally, SAP, Oracle, MS Project, Primavera, Outlook, WhatsApp, SMS, email, payment gateways and third-party tools through APIs.
+GST: GST invoicing and integration with the government GST portal are built in.
+
+=== CHUNK QDR-017 ===
+Title: Implementation time, support and data security (FAQ)
+Category: FAQ
+Source: https://quadra.in/ , https://quadra.in/faq/
+Q: How long does implementation take?
+A: Quadra ERP typically takes 30 to 45 days for a medium-sized organisation. It varies with the number of projects, locations and customisation.
+Q: Can we start with CRM and add ERP later?
+A: Yes. Many Quadra customers have done this.
+Q: Is Quadra customisable?
+A: Yes. Modules can be configured to your workflows, approvals and roles.
+Q: Is my data secure?
+A: Quadra states that it uses enterprise-grade security, role-based access control and secure cloud infrastructure.
+Q: What support is provided after implementation?
+A: Technical support, onboarding help and periodic training.
+
+=== CHUNK QDR-018 ===
+Title: Price, demo and free trial
+Category: Sales
+Source: https://quadra.in/
+Price: The website pages used for this document do not list prices. Contact sales for a quote: +91 95674 11122, sales@quadra.in.
+How to book a demo:
+1. Open https://quadra.in/
+2. Click "Book Your Demo" or "Schedule a demo".
+3. Enter name, company, designation, email, contact number and date.
+4. Choose the product: ERP, QCRM, QMART or QDOC.
+5. Click "Submit".
+Trial page: click "Let's Show You Around" or open https://quadra.in/explore-now-free-trial/
+
+=== CHUNK QDR-019 ===
+Title: Sales contact and support contact (phone, email, WhatsApp)
+Category: Contact
+Source: https://quadra.in/contact-us/
+Sales: phone +91 95674 11122, email sales@quadra.in
+WhatsApp: https://wa.me/919567411122
+Support: phone +91 92495 03977, email support@quadra.in
+Marketing: email marketing@quadra.in
+
+=== CHUNK QDR-020 ===
+Title: Office locations and addresses
+Category: Contact
+Source: https://quadra.in/contact-us/
+Registered office (Bangalore): QIS Software Pvt Ltd, No 41, Vittal Mallya Road, Bangalore 560001, India.
+Support and development centre (Kochi): QIS Software Pvt Ltd, 2nd Floor, Pocudiyil Plaza, Padamughal, Kakkanad, Kochi 682030, India.
+USA office: QIS Software Pvt Ltd, 2125 Center Ave, Fort Lee, NJ 07024, USA.
+
+=== CHUNK QDR-021 ===
+Title: Social media links
+Category: Contact
+Source: https://quadra.in/
+Facebook: https://www.facebook.com/people/Quadra-Construction-ERP/61569070636583/
+Instagram: https://www.instagram.com/quadraerp/
+LinkedIn: https://www.linkedin.com/company/quadra-software-solutions/
+X (Twitter): https://x.com/QuadraERP
+
+=== CHUNK QDR-022 ===
+Title: Client testimonials
+Category: Clients
+Source: https://quadra.in/
+- Ankur Jain, CEO, Group Satellite, Mumbai: a client for over 15 years; values the integration of sales, CRM, purchase, contracts and finance.
+- Ram Narayan Walase, MD and CEO, VBHC, Bangalore: about 10 years on Quadra ERP across 12+ projects; praises support and customisation.
+- John Thomas, Managing Partner, Noel Villas and Apartments, Kochi: a client since 2006; calls Quadra reliable and trustworthy.
+- Nitin Agarwal, Managing Director, SNN Builders, Bangalore: a long-term user who praises fast and responsive service.
+
+=== CHUNK QDR-023 ===
+Title: Website main menu and page links
+Category: Navigation
+Source: https://quadra.in/
+Top menu of quadra.in:
+- HOME: https://quadra.in/
+- ABOUT US: https://quadra.in/about-us/
+- OUR PRODUCTS > ERP: https://quadra.in/construction-erp-software/
+- OUR PRODUCTS > QCRM: https://quadra.in/real-estate-crm-software/
+- OUR PRODUCTS > QMART: https://quadra.in/shopping-mall-management-software/
+- OUR PRODUCTS > QDOC: https://quadra.in/document-management-software/
+- RERA: https://quadra.in/rera/
+- Blog: https://quadra.in/category/blog/
+- CONTACT US: https://quadra.in/contact-us/
+- FAQ: https://quadra.in/faq/
+
+=== CHUNK QDR-024 ===
+Title: How to find the About Us page
+Category: Navigation
+Source: https://quadra.in/about-us/
+Question: Where is the About page?
+1. Open https://quadra.in/
+2. Find the menu at the top of the page. On a small screen, open the menu first.
+3. Click "ABOUT US".
+Direct link: https://quadra.in/about-us/
+The page covers company history, vision, mission, values and strengths.
+
+=== CHUNK QDR-025 ===
+Title: How to find the product pages (ERP, QCRM, QMART, QDOC)
+Category: Navigation
+Source: https://quadra.in/
+1. Open https://quadra.in/
+2. In the top menu, open "OUR PRODUCTS".
+3. Click the product: "ERP" (construction ERP), "QCRM" (real estate CRM), "QMART" (mall management) or "QDOC" (document management).
+Direct links:
+ERP: https://quadra.in/construction-erp-software/
+QCRM: https://quadra.in/real-estate-crm-software/
+QMART: https://quadra.in/shopping-mall-management-software/
+QDOC: https://quadra.in/document-management-software/
+
+=== CHUNK QDR-026 ===
+Title: How to find the Contact Us page
+Category: Navigation
+Source: https://quadra.in/contact-us/
+1. Open https://quadra.in/
+2. In the top menu, click "CONTACT US".
+3. Use the listed phone numbers and emails, or fill in Name, Phone, Email and Message and click "Submit".
+Direct link: https://quadra.in/contact-us/
+
+=== CHUNK QDR-027 ===
+Title: How to find RERA, Blog and FAQ pages
+Category: Navigation
+Source: https://quadra.in/
+RERA: open https://quadra.in/ and click "RERA" in the top menu. Link: https://quadra.in/rera/
+Blog: click "Blog" in the top menu. Link: https://quadra.in/category/blog/
+FAQ: click "FAQ" in the top menu. Link: https://quadra.in/faq/
+
+=== CHUNK QDR-028 ===
+Title: How to find Careers, Terms of Use and Privacy Policy
+Category: Navigation
+Source: https://quadra.in/
+1. Open https://quadra.in/
+2. Scroll to the bottom of the page (the footer).
+3. Click "Careers", "Terms of Use" or "Privacy Policy".
+Direct links:
+Careers: https://quadra.in/career/
+Terms of Use: https://quadra.in/terms-of-use/
+Privacy Policy: https://quadra.in/privacy-policy/
